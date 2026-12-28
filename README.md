@@ -22,9 +22,9 @@ python vfmt.py
 
 Biarkan Termux berjalan. Buka http://127.0.0.1:5000/ di Chrome pada HP yang sama. Isi expiry dan masukkan satu ID uji beserta label per baris, dipisahkan spasi. Tekan **Validasi** tanpa perlu mengetik END. Tekan **Bersihkan** untuk menghapus tampilan hasil. Untuk mematikan server, kembali ke Termux dan tekan Ctrl+C.
 
-## Privasi dan batasan
 
-Gunakan data sintetis saja. Jangan masukkan nomor kartu atau CVV asli. Input terlihat saat diketik dan dikosongkan setelah diproses. Aplikasi tidak mengirim data formulir ke server atau menyimpannya di database. Hasil hanya menampilkan empat digit terakhir ID tanpa expiry atau label.
+
+## batasan
 
 Expiry hanya diperiksa formatnya. Luhn tidak menentukan status kartu. Duplikat identik dihitung sekali dalam hasil. ID dengan konflik label dikeluarkan dari hasil.
 
